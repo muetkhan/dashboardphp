@@ -1,3 +1,8 @@
+<?php
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+?>
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
   <div class="container-fluid">
     <a class="navbar-brand fw-bold" href="index.html">Motor Vehicle Registration</a>
@@ -31,14 +36,11 @@
         <li class="nav-item">
           <a class="nav-link<?= basename($_SERVER['PHP_SELF']) === 'reload.php' || basename($_SERVER['PHP_SELF']) === 'taskdash.html' ? ' active' : '' ?>" href="reload.php">Refresh Data</a>
         </li>
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" id="settingsDropdown" role="button" data-bs-toggle="dropdown">Settings</a>
-          <ul class="dropdown-menu" aria-labelledby="settingsDropdown">
-            <li><a class="dropdown-item" href="#">User Preferences</a></li>
-            <li><a class="dropdown-item" href="#">Theme</a></li>
-            <li><a class="dropdown-item" href="#">Logout</a></li>
-          </ul>
+        <?php if (isset($_SESSION['loggedin']) && $_SESSION['loggedin'] === true): ?>
+        <li class="nav-item">
+          <a class="nav-link" href="logout.php">Logout</a>
         </li>
+        <?php endif; ?>
       </ul>
     </div>
   </div>

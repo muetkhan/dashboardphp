@@ -1,3 +1,4 @@
+<?php include 'auth_check.php'; ?>
 <?php
 // Determine current FY start year (July to June fiscal year)
 $currentYearStart = (date('m') >= 7) ? date('Y') : date('Y') - 1;

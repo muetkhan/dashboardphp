@@ -1,3 +1,4 @@
+<?php include 'auth_check.php'; ?>
 <?php
 // filepath: d:\docker_php\mvr_dashboard\challanType.php
 $startFY = 2021;
