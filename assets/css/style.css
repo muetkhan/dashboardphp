@@ -1,0 +1,237 @@
+/* =================================================================
+   Elegant Dashboard Theme - Central Stylesheet
+================================================================= */
+
+/* 1. General Body & Layout
+----------------------------------------------------------------- */
+body {
+  background: linear-gradient(135deg, #f8fafc 0%, #e0e7ef 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* 2. Navigation Bar
+----------------------------------------------------------------- */
+.navbar {
+  background: linear-gradient(90deg, #232526 0%, #414345 100%) !important;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+}
+
+.navbar .nav-link {
+  transition: color 0.2s, background-color 0.2s;
+  border-radius: 0.3rem;
+  margin: 0 0.2rem;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+  color: #fff !important;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+
+/* 3. Card Styles
+----------------------------------------------------------------- */
+.card {
+  border: none;
+  border-radius: 1rem;
+  box-shadow: 0 4px 24px rgba(44, 62, 80, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+  background: linear-gradient(135deg, #fff 60%, #f0f4fa 100%);
+  margin-bottom: 1.5rem; /* Consistent margin */
+}
+
+.card:hover {
+  transform: translateY(-4px) scale(1.01);
+  box-shadow: 0 8px 32px rgba(44, 62, 80, 0.12);
+}
+
+/* Special card for elegant white look (used in revenue dash) */
+.card-elegant {
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(44, 62, 80, 0.07);
+}
+
+.card-body {
+  padding: 1.5rem;
+}
+
+.card-title {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Icon alignment in card titles */
+.card-title .svg-icon {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 0.5rem;
+}
+
+/* 4. Color Utility Classes for Cards
+----------------------------------------------------------------- */
+
+/* --- Vehicle Page Card Colors --- */
+.card.bg-black      { background: linear-gradient(135deg, #232526 60%, #414345 100%) !important; }
+.card.bg-primary    { background: linear-gradient(135deg, #4e54c8 60%, #8f94fb 100%) !important; }
+.card.bg-success    { background: linear-gradient(135deg, #11998e 60%, #38ef7d 100%) !important; }
+.card.bg-info       { background: linear-gradient(135deg, #43cea2 60%, #185a9d 100%) !important; }
+.card.bg-warning    { background: linear-gradient(135deg, #f7971e 60%, #ffd200 100%) !important; }
+.card.bg-secondary  { background: linear-gradient(135deg, #757f9a 60%, #d7dde8 100%) !important; }
+.card.bg-dark       { background: linear-gradient(135deg, #232526 60%, #414345 100%) !important; }
+
+/* --- Revenue Page Card Colors (adapted from bg-blue-*) --- */
+.card.bg-theme-darkest  { background: linear-gradient(135deg, #102542, #183a66) !important; color: #fff !important; }
+.card.bg-theme-darker   { background: linear-gradient(135deg, #274472, #3a6ea5) !important; color: #fff !important; }
+.card.bg-theme-dark     { background: linear-gradient(135deg, #3a6ea5, #5a8bd6) !important; color: #fff !important; }
+.card.bg-theme-medium   { background: linear-gradient(135deg, #5a8bd6, #7ea1d6) !important; color: #fff !important; }
+.card.bg-theme-light    { background: linear-gradient(135deg, #7ea1d6, #a1bff7) !important; color: #fff !important; }
+.card.bg-theme-lighter  { background: linear-gradient(135deg, #a1bff7, #e3eafc) !important; color: #22304a !important; }
+.card.bg-theme-lightest { background: linear-gradient(135deg, #e3eafc, #f8fafc) !important; color: #22304a !important; }
+
+
+/* 5. Table Styles
+----------------------------------------------------------------- */
+.table {
+  background: #fff;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.06);
+}
+
+.table thead.table-dark th {
+  background: linear-gradient(90deg, #232526 0%, #414345 100%) !important;
+  color: #fff;
+  border: none;
+}
+
+.table tbody tr {
+  border-bottom: 1px solid #e9ecef;
+}
+.table tbody tr:last-child {
+  border-bottom: none;
+}
+.table-secondary {
+  background: #f5f7fa !important;
+  font-weight: bold;
+}
+
+
+/* 6. Chart & Canvas Styles
+----------------------------------------------------------------- */
+canvas {
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.06);
+  padding: 1rem;
+}
+
+/* Chart container wrappers for responsive sizing */
+.chart-container-wrapper {
+  position: relative;
+  height: 350px;
+  margin: auto;
+}
+
+.pie-chart-wrapper {
+  position: relative;
+  height: 450px;
+  width: 100%;
+  max-width: 450px;
+  margin: auto;
+}
+
+.chart-container-wrapper canvas,
+.pie-chart-wrapper canvas {
+  height: 100% !important;
+  width: 100% !important;
+}
+
+
+/* 7. Form & Button Styles
+----------------------------------------------------------------- */
+.form-select {
+  border-radius: 0.5rem;
+  border: 1px solid #d1d5db;
+  background: #f8fafc;
+  color: #232526;
+  transition: border-color 0.2s;
+}
+
+.form-select:focus {
+  border-color: #4e54c8;
+  box-shadow: 0 0 0 2px #8f94fb33;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #4e54c8 0%, #8f94fb 100%);
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(90deg, #232526 0%, #414345 100%);
+  box-shadow: 0 4px 16px rgba(44, 62, 80, 0.12);
+}
+
+
+/* 8. Miscellaneous & Custom Styles
+----------------------------------------------------------------- */
+/* Vehicle Page Chart Height */
+#monthCategoryChart {
+  min-height: 420px !important;
+  max-height: 100% !important;
+}
+
+/* Vehicle Page Icon Style */
+.prominent-icon {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.18));
+  font-weight: bold;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  padding: 8px;
+}
+
+
+/* 9. Responsive Design
+----------------------------------------------------------------- */
+@media (max-width: 991px) {
+  /* For revenue page cards */
+  .row-cols-md-4 > * {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+  .chart-container-wrapper { height: 300px; }
+  .pie-chart-wrapper {
+    height: 350px;
+    max-width: 350px;
+  }
+}
+
+@media (max-width: 767px) {
+  .card, .table, canvas {
+    box-shadow: none;
+    border-radius: 0.5rem;
+  }
+}
+
+@media (max-width: 575px) {
+    /* For revenue page cards */
+  .row-cols-md-4 > * {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  .card-elegant { border-radius: 0.5rem; }
+  .chart-container-wrapper { height: 250px; }
+  .pie-chart-wrapper {
+    height: 300px;
+    max-width: 300px;
+  }
+}

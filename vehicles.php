@@ -12,19 +12,23 @@
   <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css">
   <link href="https://cdn.datatables.net/1.13.4/css/dataTables.bootstrap5.min.css" rel="stylesheet" />
 
-  <!-- Custom CSS -->
-  <link rel="stylesheet" href="style.css" />
+  <!-- DataTables CSS -->
+  <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css" />
+  <link href="https://cdn.datatables.net/1.13.4/css/dataTables.bootstrap5.min.css" rel="stylesheet" />
 
   <!-- Font Awesome for icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-<?php include 'navigations.php'; ?>
+  <?php include 'navigations.php'; ?>
 
-<!-- ===================== MAIN CONTAINER ===================== -->
-<div class="container-fluid mt-3">
+  <!-- ===================== MAIN CONTAINER ===================== -->
+  <div class="container-fluid mt-4">
 
-  <!-- ========== FILTERS ========== -->
+    <!-- ========== FILTERS ========== -->
   <div class="row mb-3">
     <div class="col-md-3">
       <select class="form-select" id="division" name="division">
@@ -696,135 +700,6 @@ $(document).ready(function() {
 
 </script>
 
-<style>
-/* Elegant Dashboard Theme */
 
-/* Body background */
-body {
-  background: linear-gradient(135deg, #f8fafc 0%, #e0e7ef 100%);
-  min-height: 100vh;
-}
-
-/* Navbar */
-.navbar {
-  background: linear-gradient(90deg, #232526 0%, #414345 100%) !important;
-  box-shadow: 0 2px 8px rgba(44,62,80,0.08);
-}
-
-/* Card Styles */
-.card {
-  border: none;
-  border-radius: 1rem;
-  box-shadow: 0 4px 24px rgba(44,62,80,0.08);
-  transition: transform 0.1s;
-  background: linear-gradient(135deg, #fff 60%, #f0f4fa 100%);
-}
-.card:hover {
-  transform: translateY(-4px) scale(1.02);
-  box-shadow: 0 8px 32px rgba(44,62,80,0.12);
-}
-.card.bg-black {
-  background: linear-gradient(135deg, #232526 60%, #414345 100%) !important;
-}
-
-/* Category Card Colors */
-.card.bg-primary    { background: linear-gradient(135deg, #4e54c8 60%, #8f94fb 100%) !important; }
-.card.bg-success    { background: linear-gradient(135deg, #11998e 60%, #38ef7d 100%) !important; }
-.card.bg-info       { background: linear-gradient(135deg, #43cea2 60%, #185a9d 100%) !important; }
-.card.bg-warning    { background: linear-gradient(135deg, #f7971e 60%, #ffd200 100%) !important; }
-.card.bg-secondary  { background: linear-gradient(135deg, #757f9a 60%, #d7dde8 100%) !important; }
-.card.bg-dark       { background: linear-gradient(135deg, #232526 60%, #414345 100%) !important; }
-
-/* Card Titles */
-.card-title {
-  font-weight: 600;
-  letter-spacing: 0.5px;
-}
-
-/* Table Styles */
-.table {
-  background: #fff;
-  border-radius: 0.75rem;
-  overflow: hidden;
-  box-shadow: 0 2px 8px rgba(44,62,80,0.06);
-}
-.table thead.table-dark th {
-  background: linear-gradient(90deg, #232526 0%, #414345 100%) !important;
-  color: #fff;
-  border: none;
-}
-.table tbody tr {
-  border-bottom: 1px solid #e9ecef;
-}
-.table tbody tr:last-child {
-  border-bottom: none;
-}
-.table-secondary {
-  background: #f5f7fa !important;
-  font-weight: bold;
-}
-
-/* Pie Chart Container */
-canvas {
-  background: #fff;
-  border-radius: 1rem;
-  box-shadow: 0 2px 8px rgba(44,62,80,0.06);
-  padding: 1rem;
-}
-
-/* Filter Selects */
-.form-select {
-  border-radius: 0.5rem;
-  border: 1px solid #d1d5db;
-  background: #f8fafc;
-  color: #232526;
-  transition: border-color 0.2s;
-}
-.form-select:focus {
-  border-color: #4e54c8;
-  box-shadow: 0 0 0 2px #8f94fb33;
-}
-
-/* Filter Button */
-.btn-primary {
-  background: linear-gradient(90deg, #4e54c8 0%, #8f94fb 100%);
-  border: none;
-  border-radius: 0.5rem;
-  font-weight: 600;
-  letter-spacing: 0.5px;
-  box-shadow: 0 2px 8px rgba(44,62,80,0.08);
-  transition: background 0.2s, box-shadow 0.2s;
-}
-.btn-primary:hover {
-  background: linear-gradient(90deg, #232526 0%, #414345 100%);
-  box-shadow: 0 4px 16px rgba(44,62,80,0.12);
-}
-
-/* Custom styles */
-#monthCategoryChart {
-  min-height: 420px !important;
-  max-height: 100% !important;
-}
-
-/* Prominent icon style */
-.prominent-icon {
-  display: block;
-  margin-left: auto;
-  margin-right: auto;
-  filter: drop-shadow(0 4px 12px rgba(0,0,0,0.18));
-  font-weight: bold;
-  background: rgba(255,255,255,0.15);
-  border-radius: 50%;
-  padding: 8px;
-}
-
-/* Responsive tweaks */
-@media (max-width: 767px) {
-  .card, .table, canvas {
-    box-shadow: none;
-    border-radius: 0.5rem;
-  }
-}
-</style>
 </body>
 </html>

@@ -1,11 +1,11 @@
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
   <div class="container-fluid">
-    <a class="navbar-brand" href="index.html">Motor Vehicle Registration</a>
+    <a class="navbar-brand fw-bold" href="index.html">Motor Vehicle Registration</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarNavDropdown">
-      <ul class="navbar-nav">
+      <ul class="navbar-nav ms-auto">
         <li class="nav-item">
           <a class="nav-link<?= basename($_SERVER['PHP_SELF']) === 'vehicles.php' || basename($_SERVER['PHP_SELF']) === 'index.html' ? ' active' : '' ?>" href="vehicles.php">Vehicles</a>
         </li>
